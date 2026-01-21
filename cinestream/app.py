@@ -30,8 +30,51 @@ movies_data = [
     ("Joker", "Drama psychological"),
     ("Titanic", "Romance drama"),
     ("The Martian", "Sci-Fi space survival"),
-    ("Arrival", "Sci-Fi alien communication")
+    ("Arrival", "Sci-Fi alien communication"),
+     ("Avatar", "Sci-Fi alien adventure"),
+    ("John Wick", "Action revenge thriller"),
+    ("The Matrix", "Sci-Fi virtual reality"),
+    ("Fight Club", "Psychological drama"),
+    ("Forrest Gump", "Drama life journey"),
+    ("The Shawshank Redemption", "Drama prison hope"),
+    ("Iron Man", "Action superhero tech"),
+    ("Doctor Strange", "Fantasy magic superhero"),
+    ("Gravity", "Sci-Fi space survival"),
+    ("Edge of Tomorrow", "Sci-Fi time loop"),
+
+    ("Parasite", "Thriller social drama"),
+    ("Dune", "Sci-Fi desert politics"),
+    ("The Wolf of Wall Street", "Crime business drama"),
+    ("Mad Max Fury Road", "Action post-apocalyptic"),
+    ("A Quiet Place", "Horror survival"),
+    ("Her", "Romance sci-fi AI"),
+    ("Blade Runner 2049", "Sci-Fi cyberpunk"),
+    ("Oppenheimer", "Historical biographical drama"),
+    ("Batman Begins", "Action origin story"),
+     ("The Prestige", "Mystery thriller drama"),
+    ("Se7en", "Crime serial killer"),
+    ("Gone Girl", "Mystery psychological thriller"),
+    ("The Social Network", "Drama technology"),
+    ("The Imitation Game", "Drama war computing"),
+    ("Inglourious Basterds", "War action drama"),
+    ("Logan", "Action emotional superhero"),
+    ("Deadpool", "Action comedy superhero"),
+    ("The Conjuring", "Horror supernatural"),
+    ("It", "Horror psychological"),
+
+    ("La La Land", "Romance musical drama"),
+    ("Whiplash", "Drama music obsession"),
+    ("Shutter Island", "Psychological mystery"),
+    ("Black Panther", "Action superhero culture"),
+    ("The Hunger Games", "Sci-Fi survival dystopia"),
+    ("Ready Player One", "Sci-Fi virtual gaming"),
+    ("No Country for Old Men", "Crime thriller"),
+    ("The Revenant", "Survival revenge drama"),
+    ("1917", "War single-shot drama"),
+    ("Pirates of the Caribbean", "Adventure fantasy pirate")
 ]
+
+
 
 df = pd.DataFrame(movies_data, columns=["title", "genre"])
 df["combined"] = df["title"] + " " + df["genre"]
